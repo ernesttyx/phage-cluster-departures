@@ -1,0 +1,6 @@
+cluster,subcluster,intruder,intruder_host,majority_host,intruder_accession,intruder_ncbi_name_hits,mate_taxon_genera
+A,A1,Viktorius,Arthrobacter,Mycobacterium,,0,Caudoviricetes incertae sedis
+AA,A1,Salmon2020,Gordonia,Mycobacterium,,0,
+D,D1,Pearl1080,Gordonia,Mycobacterium,,0,Plotvirus; Siphoviridae
+F,F1,Bigsby,Microbacterium,Mycobacterium,,0,?; Gracegardnervirinae
+M,M1,BeilaStation,Streptomyces,Mycobacterium,,0,Bongovirus; Mclasvirinae

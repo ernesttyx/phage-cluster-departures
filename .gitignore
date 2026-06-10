@@ -1,0 +1,4 @@
+# Regenerable API cache (re-create with: python fetch.py)
+data/
+__pycache__/
+*.pyc
